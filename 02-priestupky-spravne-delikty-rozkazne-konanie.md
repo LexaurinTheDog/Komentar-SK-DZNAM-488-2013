@@ -66,6 +66,13 @@ Odsek 8 obsahuje lehotu na začatie konania – 60 dní odo dňa porušenia povi
 
 Príklad: Prevádzkovateľ autopožičovne má v jednom mesiaci zistené jazdy bez známky dvoma rôznymi vozidlami. Okresný úrad musí viesť dve samostatné konania a uložiť dve pokuty; ak by išlo o opakované jazdy jedného vozidla, uloží sa v jednom konaní len jedna pokuta.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Stk/8/2025](https://obcan.justice.sk/content/public/item/fbdb0f4d-3866-4e6e-bba6-c2226d4e4bc1) — 25. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Stk-8-2025.md)
+  > „Kasačný súd k danému argumentu uvádza, že dôvod, pre ktorý nedošlo k realizácii platobného príkazu, na účely liberácie zo zodpovednosti za správny delikt podľa § 10a ods. 1 zákona č. 488/2013 Z. z., nie je relevantný. Zákon č. 488/2013 Z. z. v ustanovení § 12 ods. 1 upravuje dôvody, pre ktoré je vec odložená, pričom sťažovateľkou iba tvrdený, nie však preukázaný dôvod, medzi ne nepatrí.“
+- *NSS SR* [5Stk/1/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 26. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Stk-1-2021.md)
+  > „kasačný súd poukazuje na skutočnosť, že ukladanie pokút vo vzťahu k ich výške závisí od správnej úvahy príslušného správneho orgánu, ktorá je determinovaná zákonným rozmedzím a zásadami ukladania sankcií (napr. požiadavka prevencie a pod.). Nie je v tejto súvislosti úlohou krajského súdu pre žalovaného konkretizovať situácie, za ktorých možno uložiť pokutu vo výške hornej sadzby.“
+
 #### Osobitné ustanovenia o správnom delikte prevádzkovateľa vozidla
 
 ### § 11
@@ -110,6 +117,12 @@ Odsek 10 ukladá ministerstvu každé tri roky zaslať Európskej komisii súhrn
 
 Príklad: Kamera zaznamená vozidlo s rakúskou evidenciou bez známky 5. a 20. apríla. Okresný úrad v sídle kraja, kde bolo porušenie zistené prvýkrát, vydá jeden rozkaz na 150 eur v nemčine i slovenčine; ak prevádzkovateľ do 15 dní od doručenia uhradí 100 eur, pokuta je uhradená.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Stk/13/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Stk-13-2022.md)
+  > „Kasačný súd sa nestotožňuje s právnym názorom sťažovateľky, že ustanovenie § 11 ods. 6 zákona č. 488/2013 Z. z. v znení účinnom od 21.07.2020 („pokutu možno uložiť do 60 dní odo dňa uloženia povinnosti“) je takým, ktoré by spôsobovalo zánik zodpovednosti sťažovateľky za správny delikt, nakoľko otázka, či určité konanie je alebo nie je protiprávne, je otázkou hmotnoprávnou. Ustanovenie § 11 ods. 6 ani po novelizácii zákonom č. 198/2020 Z. z. charakter hmotnoprávneho ustanovenia nenadobudlo.“
+  *Poznámka:* Rozhodnutie sa týka § 11 ods. 6 v znení účinnom do 20. 7. 2020 a po novele zákonom č. 198/2020 Z. z.; platné znenie určuje lehotu na uloženie pokuty dva roky odo dňa porušenia povinnosti.
+
 ### § 12
 
 **Znenie predpisu:**
@@ -139,6 +152,13 @@ Osobitnú povahu má písmeno f). Vec sa odloží, ak prevádzkovateľovi bola u
 Odsek 2 upravuje procesnú formu. Pri dôvodoch podľa písm. a) až e) sa rozhodnutie nevydáva a prevádzkovateľ sa o odložení ani neupovedomuje – vec sa vybaví interne. Pri písm. f) sa rozhodnutie vydáva, ale odvolanie proti nemu nie je prípustné. Dôvody podľa odseku 1 majú význam aj po podaní odporu: ak ich okresný úrad zistí, konanie zastaví (§ 13 ods. 6), a pri peňažnej záruke určujú, kedy záruka neprepadne (§ 15 ods. 7 písm. b) a c).
 
 Príklad: Prevádzkovateľ dostal v januári rozkaz, pokutu zaplatil a kúpil si ročnú známku. V marci mu príde ďalší podnet za decembrovú jazdu. Okresný úrad vec odloží podľa písm. f) rozhodnutím, proti ktorému nie je odvolanie prípustné.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Stk/5/2021](https://obcan.justice.sk/content/public/item/be371f87-dc3f-4c38-bd0b-14c08255496d) — 27. 4. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Stk-5-2021.md)
+  > „Kasačný súd tak vychádzajúc zo spisového materiálu konštatuje, že žalobkyňa preukázateľne realizovala úhradu diaľničnej známky a teda nenaplnila objektívnu stránku skutkovej podstaty správneho deliktu podľa § 10a ods. 1 zákona č. 488/2013 Z. z. Z uvedeného dôvodu je potrebné vec odložiť podľa § 12 ods. 1 písm. b) zákona č. 488/2013 Z. z.“
+  >
+  > „Pri hodnotení správnych deliktov, ktoré sú hraničné, je žiaduce brať do úvahy aj materiálnu nebezpečnosť konania, aby príliš formalistická aplikácia nebola nespravodlivá a neprimeraná.“
 
 ### § 13
 
@@ -175,6 +195,15 @@ Podľa odseku 4 sa o odmietnutí odporu vydáva rozhodnutie bez možnosti odvola
 Odsek 7 zavádza paušálne trovy konania 30 eur, ktoré sa ukladajú prevádzkovateľovi, ak mu je po podaní odporu uložená pokuta. Sú splatné spolu s pokutou a sú príjmom štátneho rozpočtu. Odsek 8 umožňuje automatizáciu formy: rozkaz a uvedené rozhodnutia môžu obsahovať predtlačený odtlačok pečiatky a faksimile podpisu a spis sa môže viesť len elektronicky.
 
 Príklad: Prevádzkovateľ podá odpor s jedinou vetou „nesúhlasím“. Okresný úrad ho odmietne pre nedostatok odôvodnenia a rozkaz nadobudne právoplatnosť. Ak by naopak pripojil potvrdenie o úhrade známky podľa § 5 ods. 3, odpor by bol riadny a úrad by mohol konanie zastaviť podľa § 12 ods. 1 písm. b).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Asan/10/2019](https://obcan.justice.sk/content/public/item/98912663-5f66-4a51-860f-4cb20b890a41) — 25. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Asan-10-2019.md)
+  > „Rozhodnutie o odmietnutí odporu proti rozkazu o uložení pokuty je totiž principiálne rozhodnutím procesným, ktorým správny orgán deklaruje, že pre chýbajúce odôvodnenie takéhoto podania alebo absenciu iných jeho podstatných náležitostí sa meritom veci (otázkou spáchania správneho deliktu) nebude zaoberať, v dôsledku čoho rozkaz nadobúda právoplatnosť.“
+  >
+  > „Keďže sťažovateľka podala proti rozkazu o uložení pokuty odpor s jasným odôvodením, prečo nesúhlasí s tým, že sa dopustila správneho deliktu, považoval sa rozkaz priamo na základe zákona (§ 13 ods. 5 zákona č. 488/2013 Z.z.) za zrušený a žalovaný mal v konaní o správnom delikte pokračovať podľa ustanovení Správneho poriadku, ktorého právnym režimom sa konanie podľa zákona č. 488/2013 Z.z. subsidiárne spravuje (§ 16 zákona č. 488/2013 Z.z.).“
+- *NS SR* [4Asan/17/2018](https://www.nsud.sk/data/att/6f0/526188.aaf367.pdf) — 2. 4. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Asan-17-2018.md)
+  > „Najvyšší súd uzatvára, že absencia predloženia listinného dôkazu o úhrade diaľničnej známky bez ďalších relevantných tvrdení s riadnym označením ďalších dôkazov rozumne či logicky spôsobilých preukázať jej úhradu, bez ďalšieho odôvodňuje postup správneho orgánu podľa § 13 ods. 3 písm. a/ zákona č. 488/2013 Z. z.“
 
 ### § 14 — Vylúčenie súbežných konaní
 
@@ -265,3 +294,8 @@ Ustanovenie § 16 určuje vzťah zákona k všeobecnému predpisu o správnom ko
 Zákon obsahuje viacero odchýlok, ktoré majú prednosť: rozkazné konanie bez ďalšieho dokazovania (§ 11 ods. 1), zákaz doručovania rozkazu verejnou vyhláškou (§ 13 ods. 1), povinné odôvodnenie odporu a výslovné vylúčenie § 19 ods. 3 správneho poriadku (§ 13 ods. 2), vylúčenie odvolania proti viacerým rozhodnutiam (§ 12 ods. 2, § 13 ods. 4 a 6), osobitné lehoty (§ 10a ods. 8, § 11 ods. 6) a elektronické vedenie spisu s faksimile podpisu (§ 13 ods. 8). V ostatných otázkach, napríklad pri doručovaní, počítaní lehôt, nazeraní do spisu či náležitostiach rozhodnutia, sa uplatní správny poriadok.
 
 Pri priestupku vodiča podľa § 10 je postup odlišný: § 10 ods. 5 odkazuje primárne na všeobecný predpis o priestupkoch (poznámka [22] pri § 10), takže pre priestupok je rozhodujúca predovšetkým táto úprava. Ustanovenie § 16 má preto praktický význam najmä pre konanie o správnom delikte prevádzkovateľa vozidla podľa § 10a až § 15.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Asan/10/2019](https://obcan.justice.sk/content/public/item/98912663-5f66-4a51-860f-4cb20b890a41) — 25. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Asan-10-2019.md)
+  > „Keďže sťažovateľka podala proti rozkazu o uložení pokuty odpor s jasným odôvodením, prečo nesúhlasí s tým, že sa dopustila správneho deliktu, považoval sa rozkaz priamo na základe zákona (§ 13 ods. 5 zákona č. 488/2013 Z.z.) za zrušený a žalovaný mal v konaní o správnom delikte pokračovať podľa ustanovení Správneho poriadku, ktorého právnym režimom sa konanie podľa zákona č. 488/2013 Z.z. subsidiárne spravuje (§ 16 zákona č. 488/2013 Z.z.).“

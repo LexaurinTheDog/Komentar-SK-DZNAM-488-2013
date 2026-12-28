@@ -72,6 +72,11 @@ Formulácia „konania o uložení pokuty“ je širšia ako v predchádzajúcic
 
 Ani toto ustanovenie neobsahuje výhradu v prospech páchateľa. Pre jeho výklad platí to, čo bolo uvedené pri § 16d: všeobecnú zásadu priaznivejšej neskoršej úpravy v správnom trestaní nemožno vylúčiť iba mlčaním prechodného ustanovenia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Stk/13/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Stk-13-2022.md)
+  > „O zániku sankcionovateľnosti užívania diaľnic motorovým vozidlom bez úhrady diaľničnej známky s odkazom na trestnoprávnu zásadu použitia neskoršieho zákona, ak je to pre páchateľa priaznivejšie, by sa dalo uvažovať vtedy, ak by zákonodarca neskorším zákonom zrušil povinnosť úhrady za užívanie diaľnic motorovými vozidlami, alebo by pristúpil k určitej forme „generálneho pardonu“ pre všetkých, ktorí sa porušenia povinnosti dopustili, k čomu však doposiaľ nedošlo. Správny súd preto postupoval právne korektne, keď v prípade sťažovateľky pristúpil k aplikácii intertemporálneho ustanovenia § 16e zákona č. 488/2013 Z. z., podľa ktorého konania o uložení pokuty začaté a právoplatne neskončené pred účinnosťou zákona č. 198/2020 Z. z. sa dokončia podľa doterajších predpisov a v nadväznosti na to postup správnych orgánov posúdil ako zákonný.“
+
 ### § 16f — Prechodné ustanovenie k úprave účinnej dňom vyhlásenia
 
 **Znenie predpisu:**

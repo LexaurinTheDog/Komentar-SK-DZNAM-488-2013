@@ -64,6 +64,11 @@ Odsek 6 určuje, že výnos z diaľničných známok je príjmom Národnej diaľ
 
 Príklad: Rodina cestuje obytným automobilom kategórie M1 s hmotnosťou 3,8 t. Keďže ide o vozidlo kategórie M1, podlieha diaľničnej známke podľa písm. a), nie mýtu, hoci hranicu 3,5 t prekračuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Stk/8/2025](https://obcan.justice.sk/content/public/item/fbdb0f4d-3866-4e6e-bba6-c2226d4e4bc1) — 25. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Stk-8-2025.md)
+  > „Základnou povinnosťou prevádzkovateľa vozidla (ide o osobu, ktorá je zapísaná v osvedčení o evidencii motorového vozidla časť I a časť II ako držiteľ osvedčenia alebo takáto osoba zapísaná v osvedčení o evidencii motorového vozidla vydanom v cudzine) je zabezpečiť, aby pri užívaní vymedzených úsekov diaľnic vozidlom alebo jazdnou súpravou bola splnená povinnosť úhrady diaľničnej známky (§ 4 ods. 2 zákona č. 488/2013 Z. z.) z dôvodu, že vymedzené úseky diaľnic označené dopravnými značkami možno užívať po zaplatení úhrady diaľničnej známky za ich užívanie (§ 2 ods. 2 zákona č. 488/2013 Z. z.). V prípade, ak prevádzkovateľ vozidla užíva vymedzené úseky diaľnic bez toho, aby preukázal splnenie povinnosti zaplatenia úhrady diaľničnej známky, dopúšťa sa správneho deliktu podľa § 10a ods. 1 zákona č. 488/2013 Z. z., za ktorý citovaný zákon ukladá pokutu od 150 eur do 500 eur.“
+
 ### § 3 — Platnosť diaľničnej známky
 
 **Znenie predpisu:**
@@ -107,6 +112,13 @@ Odsek 2 ukladá prevádzkovateľovi vozidla (vymedzenému v § 2 ods. 5) povinno
 Obe povinnosti existujú súbežne, zákon však vylučuje dvojité potrestanie za to isté porušenie v tom istom kalendárnom mesiaci (§ 14). Povinnosť podľa § 4 sa podľa § 5 ods. 4 považuje za porušenú aj pri nesprávnom alebo neúplnom zadaní údajov o vozidle, ak nedôjde k ich oprave. Na prevádzkovateľa a vodiča oslobodeného vozidla, ktoré nebolo zaregistrované, sa povinnosť podľa § 4 vzťahuje v plnom rozsahu (§ 7 ods. 2).
 
 Príklad: Spoločnosť prenajme dodávku zamestnancovi na súkromnú cestu a ten nezaplatí známku. Spoločnosť ako prevádzkovateľ zodpovedá za správny delikt podľa § 10a, aj keď o jazde nevedela; zamestnanec sa mohol dopustiť priestupku podľa § 10, za ten istý mesiac však nemožno postihnúť oboch.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Stk/1/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 26. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Stk-1-2021.md)
+  > „Práve § 4 ods. 2 zákona č. 488/2013 Z.z. v spojení s § 10a ods. 1 cit. zákona determinuje tzv. objektívnu stránku správneho deliktu, teda konanie, ktoré sa považuje za protiprávne. Zákon č. 488/2013 Z. z. teda sankcionuje porušenie v zákone výslovne upravenej povinnosti, ktorou je uhradenie diaľničnej známky prevádzkovateľom vozidla pri užívaní vymedzených úsekov ciest vozidlom. Kasačný súd v nadväznosti na uvedené poukazuje na to, že samotnú povinnosť oznámenia zmeny EČ vozidla zákon neupravuje a taktiež neupravuje ani jej prípadné porušenie. Súčasne podľa kasačného súdu z ustanovení zákona č. 488/2013 Z.z. nevyplýva, že neoznámenie zmeny EČ vozidla by bolo možné subsumovať pod porušenie povinnosti podľa § 4 ods. 2 cit. zákona.“
+- *NS SR* [3Asan/34/2019](https://obcan.justice.sk/content/public/item/a810b159-4765-4125-9896-7361a2b98e30) — 25. 3. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Asan-34-2019.md)
+  > „Ako už bolo uvedené vyššie, na naplnenie predmetnej skutkovej podstaty je potrebné, aby subjekt neuhradil poplatok za diaľničnú známku a používal vymedzené úseky ciest, teda nesankcionuje sa nesprávne alebo neúplné zadanie údajov. Takýto výklad by totiž znamenal, že by neexistoval rozdiel medzi osobou, ktorá zaplatila poplatok za diaľničnú známku ale zadala nesprávne a neúplne údaje a osobou, ktorá za diaľničnú známku nezaplatila vôbec.“
 
 ### § 5
 
@@ -157,6 +169,13 @@ Odsek 2 upravuje spôsoby úhrady: na predajných miestach (v hotovosti, kartou 
 Odsek 4 je pre prax najvýznamnejší. Za správnosť a úplnosť zadaných údajov zodpovedá prevádzkovateľ vozidla alebo vodič a nesprávne či neúplné zadanie sa považuje za porušenie povinnosti úhrady podľa § 4. Ide o zákonnú fikciu: aj keď užívateľ peniaze zaplatil, pri chybe v evidenčnom čísle sa na vozidlo hľadí ako na vozidlo bez známky. Fikcia sa neuplatní, ak dôjde k oprave alebo doplneniu údajov v súlade so všeobecnými podmienkami podľa odseku 5. Odsek 5 tak zveruje správcovi výberu (§ 8) určenie podmienok úhrady, vrátenia úhrady, zmien v evidencii a opráv údajov; tieto podmienky majú preto priamy vplyv na zodpovednosť podľa § 10 a § 10a.
 
 Príklad: Vodič pri kúpe známky zamení v evidenčnom čísle písmeno „O“ za číslicu „0“. Kamera správcu vozidlo vyhodnotí ako nezaplatené. Ak chybu vodič opraví postupom podľa všeobecných podmienok, fikcia porušenia sa neuplatní; ak tak neurobí, hrozí prevádzkovateľovi rozkaz podľa § 11.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Stk/1/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 26. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Stk-1-2021.md)
+  > „Pokiaľ sťažovateľ argumentoval poukazom na splnomocňovacie ustanovenie § 5 ods. 4 zákona č. 488/2013 Z.z., ktoré pri úprave podrobností úhrady odkazuje na VOP, kasačný súd pridŕžajúc sa záverov rozsudku sp.zn. 3Asan/34/2019 uvádza, že tieto nemožno vnímať ako podklad pre vyvodenie zodpovednosti za správny delikt resp. ako právny rámec zaväzujúci správne orgány. Podmienky úhrady a ostatné podrobnosti, ktoré sú upravené vo VOP, sú prevažne technického charakteru resp. upravujú určité praktické otázky relevantné pre úpravu vzťahov medzi súkromnými subjektmi - prevádzkovateľom vozidla a NDS.“
+- *NSS SR* [8Stk/8/2025](https://obcan.justice.sk/content/public/item/fbdb0f4d-3866-4e6e-bba6-c2226d4e4bc1) — 25. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Stk-8-2025.md)
+  > „K tvrdeniu sťažovateľky, že zákon nevyžaduje čakať na toto potvrdenie, kasačný súd uvádza, že je síce pravdou, že zákon neukladá povinnosť využívať diaľnice až po obdržaní potvrdenia o úhrade, avšak toto potvrdenie verifikuje skutočnosť, že úhrada diaľničnej známky bola zrealizovaná a tiež odkedy diaľničná známka platí, t. j. odkedy je prevádzkovateľ oprávnený užívať vymedzené úseky diaľnic.“
 
 ### § 7 — Oslobodenie od úhrady diaľničnej známky
 
