@@ -29,3 +29,9 @@
 - § 10a — Správny delikt — [02-priestupky-spravne-delikty-rozkazne-konanie.md](../02-priestupky-spravne-delikty-rozkazne-konanie.md)
 - § 4 — [01-zakladne-ustanovenia-uhrada-oslobodenie-kontrola.md](../01-zakladne-ustanovenia-uhrada-oslobodenie-kontrola.md)
 - § 5 — [01-zakladne-ustanovenia-uhrada-oslobodenie-kontrola.md](../01-zakladne-ustanovenia-uhrada-oslobodenie-kontrola.md)
+
+## Význam pre [§ 10a](../02-priestupky-spravne-delikty-rozkazne-konanie.md#jud-sk-10a-iii-us-128-2023)
+
+**Rozsah zrušenia rozsudku 5Stk/1/2021.** Ústavný súd zrušil rozsudok iba v časti o nepriznaní náhrady trov kasačného konania. Pri posúdení trov bolo treba zohľadniť, že žalobcovi vznikli v dôsledku kasačnej sťažnosti žalovaného. Výrok o zamietnutí kasačnej sťažnosti zostal týmto nálezom nedotknutý.
+
+*ÚS SR, nález [III. ÚS 128/2023](https://www.ustavnysud.sk/docDownload/dae80011-2d45-473d-bb9a-e7f17a21ea5d) z 25. 5. 2023, ECLI:SK:USSR:2023:3.US.128.2023.2, výroky 1 a 2 a body 14 až 16.*

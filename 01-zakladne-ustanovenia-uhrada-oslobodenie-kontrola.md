@@ -69,6 +69,12 @@ Príklad: Rodina cestuje obytným automobilom kategórie M1 s hmotnosťou 3,8 t.
 - *NSS SR* [8Stk/8/2025](https://obcan.justice.sk/content/public/item/fbdb0f4d-3866-4e6e-bba6-c2226d4e4bc1) — 25. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Stk-8-2025.md)
   > „Základnou povinnosťou prevádzkovateľa vozidla (ide o osobu, ktorá je zapísaná v osvedčení o evidencii motorového vozidla časť I a časť II ako držiteľ osvedčenia alebo takáto osoba zapísaná v osvedčení o evidencii motorového vozidla vydanom v cudzine) je zabezpečiť, aby pri užívaní vymedzených úsekov diaľnic vozidlom alebo jazdnou súpravou bola splnená povinnosť úhrady diaľničnej známky (§ 4 ods. 2 zákona č. 488/2013 Z. z.) z dôvodu, že vymedzené úseky diaľnic označené dopravnými značkami možno užívať po zaplatení úhrady diaľničnej známky za ich užívanie (§ 2 ods. 2 zákona č. 488/2013 Z. z.). V prípade, ak prevádzkovateľ vozidla užíva vymedzené úseky diaľnic bez toho, aby preukázal splnenie povinnosti zaplatenia úhrady diaľničnej známky, dopúšťa sa správneho deliktu podľa § 10a ods. 1 zákona č. 488/2013 Z. z., za ktorý citovaný zákon ukladá pokutu od 150 eur do 500 eur.“
 
+<a name="jud-sk-2-8stk-8-2025"></a>
+
+**Čo preukazuje úspešné overenie platby?** Pri jazde po D1 dňa 9. 2. 2022 bola sporná úhrada známky. Banka potvrdila úspešné overenie oprávnenia použiť platobný prostriedok cez 3D Secure. Zároveň uviedla, že platobný príkaz nedostala. Prevádzkovateľka nepredložila výpis z účtu ani iné potvrdenie o platbe. Podľa kasačného súdu nemusela čakať na doručenie potvrdenia, musela však zabezpečiť úhradu pred použitím spoplatneného úseku. Technický problém bol iba možným vysvetlením neúspešnej platby. Súd kasačnú sťažnosť zamietol.
+
+*NSS SR, rozsudok [8Stk/8/2025](https://obcan.justice.sk/content/public/item/fbdb0f4d-3866-4e6e-bba6-c2226d4e4bc1) z 25. 9. 2025, ECLI:SK:NSSSR:2025:3022200269.2, výrok I a body 23 až 29.* · [Karta rozhodnutia](judikatura/NSS-SR-8Stk-8-2025.md)
+
 ### § 3 — Platnosť diaľničnej známky
 
 **Znenie predpisu:**

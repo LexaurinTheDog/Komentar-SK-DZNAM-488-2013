@@ -1,8 +1,10 @@
 # Judikatúra citovaná v komentári (DZNAM-488-2013)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 7 rozhodnutí, 13 citácií pri 9 z 26 komentovaných ustanovení.
+Pôvodný výber obsahuje rozhodnutia citované v komentári — 7 rozhodnutí, 13 citácií pri 9 z 26 komentovaných ustanovení.
 
-**Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
+Doplnené rozbory zahŕňajú aj ďalší priebeh konania a rozhodnutia Ústavného súdu SR. Uvedené počty sa vzťahujú na pôvodný výber.
+
+**Metóda pôvodného výberu:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
