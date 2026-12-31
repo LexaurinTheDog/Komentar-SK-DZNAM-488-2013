@@ -29,3 +29,9 @@
 - § 10a — Správny delikt — [02-priestupky-spravne-delikty-rozkazne-konanie.md](../02-priestupky-spravne-delikty-rozkazne-konanie.md)
 - § 5 — [01-zakladne-ustanovenia-uhrada-oslobodenie-kontrola.md](../01-zakladne-ustanovenia-uhrada-oslobodenie-kontrola.md)
 - § 2 — Základné ustanovenia — [01-zakladne-ustanovenia-uhrada-oslobodenie-kontrola.md](../01-zakladne-ustanovenia-uhrada-oslobodenie-kontrola.md)
+
+## Význam pre [§ 2 ods. 2](../01-zakladne-ustanovenia-uhrada-oslobodenie-kontrola.md#jud-sk-2-8stk-8-2025)
+
+**Čo preukazuje úspešné overenie platby?** Pri jazde po D1 dňa 9. 2. 2022 bola sporná úhrada známky. Banka potvrdila úspešné overenie oprávnenia použiť platobný prostriedok cez 3D Secure. Zároveň uviedla, že platobný príkaz nedostala. Prevádzkovateľka nepredložila výpis z účtu ani iné potvrdenie o platbe. Podľa kasačného súdu nemusela čakať na doručenie potvrdenia, musela však zabezpečiť úhradu pred použitím spoplatneného úseku. Technický problém bol iba možným vysvetlením neúspešnej platby. Súd kasačnú sťažnosť zamietol.
+
+*NSS SR, rozsudok [8Stk/8/2025](https://obcan.justice.sk/content/public/item/fbdb0f4d-3866-4e6e-bba6-c2226d4e4bc1) z 25. 9. 2025, ECLI:SK:NSSSR:2025:3022200269.2, výrok I a body 23 až 29.*

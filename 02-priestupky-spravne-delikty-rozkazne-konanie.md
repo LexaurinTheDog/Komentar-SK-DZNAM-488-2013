@@ -73,6 +73,12 @@ Príklad: Prevádzkovateľ autopožičovne má v jednom mesiaci zistené jazdy b
 - *NSS SR* [5Stk/1/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 26. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Stk-1-2021.md)
   > „kasačný súd poukazuje na skutočnosť, že ukladanie pokút vo vzťahu k ich výške závisí od správnej úvahy príslušného správneho orgánu, ktorá je determinovaná zákonným rozmedzím a zásadami ukladania sankcií (napr. požiadavka prevencie a pod.). Nie je v tejto súvislosti úlohou krajského súdu pre žalovaného konkretizovať situácie, za ktorých možno uložiť pokutu vo výške hornej sadzby.“
 
+<a name="jud-sk-10a-iii-us-128-2023"></a>
+
+**Rozsah zrušenia rozsudku 5Stk/1/2021.** Ústavný súd zrušil rozsudok iba v časti o nepriznaní náhrady trov kasačného konania. Pri posúdení trov bolo treba zohľadniť, že žalobcovi vznikli v dôsledku kasačnej sťažnosti žalovaného. Výrok o zamietnutí kasačnej sťažnosti zostal týmto nálezom nedotknutý.
+
+*ÚS SR, nález [III. ÚS 128/2023](https://www.ustavnysud.sk/docDownload/dae80011-2d45-473d-bb9a-e7f17a21ea5d) z 25. 5. 2023, ECLI:SK:USSR:2023:3.US.128.2023.2, výroky 1 a 2 a body 14 až 16.* · [Karta rozhodnutia](judikatura/NSS-SR-5Stk-1-2021.md)
+
 #### Osobitné ustanovenia o správnom delikte prevádzkovateľa vozidla
 
 ### § 11
